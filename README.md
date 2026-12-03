@@ -45,7 +45,7 @@ Aspiring Secondary Maths Teacher
 - [Lab 5 - Geometry Shaders (Geometry Shader & Silhouette)](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab5_Geometry-Shaders)
 - [Lab 6 - Particle System](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab6_Particle-System)
 - [Lab 7 - C++ 11](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab8_C-11)
-- Lab 8 - Data Oriented Design
+- [Lab 8 - Data Oriented Design](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab8_Data-Oriented-Design)
 ### Cross Platform Development: ✓(W8)
 #### Labs
 - [Lab 2 - Dart Oop](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab2_Dart-Oop)
