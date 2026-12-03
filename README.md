@@ -28,14 +28,14 @@ Aspiring Secondary Maths Teacher
 ## Third Year Modules:
 ### Honours Degree Project:
 - [Artefact Deliverable](https://github.com/tristanwalmsley/CO3008_Honours-Degree-Project)
-### Games Development 2: ✓(W6)
+### Games Development 2: ✓(W8)
 #### Labs
 - [Lab 1 - Entity Intro](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab1_Entity-Intro)
 - [Lab 2 & 3 - Car Tag](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab2-3_Car-Tag)
 - [Lab 4 - Game Data](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab5_Geometry-Shaders)
 - [Lab 5 - Lua Integration](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab5_Lua-Integration)
 - [Lab 6 - Component Entities](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab6_Component-Entities)
-- Lab 7 - Concurrent Programming
+- [Lab 7 - Concurrent Programming](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab8_Data-Oriented-Design)
 ### Maths and Technologies for Games: ✓(W8)
 #### Labs
 - [Lab 1 - Quaternion Class](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab1_Quaternion-Class)
