@@ -28,14 +28,15 @@ Aspiring Secondary Maths Teacher
 ## Third Year Modules:
 ### Honours Degree Project:
 - [Artefact Deliverable](https://github.com/tristanwalmsley/CO3008_Honours-Degree-Project)
-### Games Development 2:
+### Games Development 2: ✓(W6)
 #### Labs
 - [Lab 1 - Entity Intro](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab1_Entity-Intro)
 - [Lab 2 & 3 - Car Tag](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab2-3_Car-Tag)
 - [Lab 4 - Game Data](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab5_Geometry-Shaders)
 - [Lab 5 - Lua Integration](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab5_Lua-Integration)
 - [Lab 6 - Component Entities](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab6_Component-Entities)
-### Maths and Technologies for Games:
+- Lab 7 - Concurrent Programming
+### Maths and Technologies for Games: ✓(W8)
 #### Labs
 - [Lab 1 - Quaternion Class](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab1_Quaternion-Class)
 - [Lab 2 - Keyframe Animation](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab2_Keyframe-Animation)
@@ -43,7 +44,9 @@ Aspiring Secondary Maths Teacher
 - [Lab 4 - Optimisation](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab4_Optimisation)
 - [Lab 5 - Geometry Shaders (Geometry Shader & Silhouette)](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab5_Geometry-Shaders)
 - [Lab 6 - Particle System](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab6_Particle-System)
-### Cross Platform Development: ✓
+- [Lab 7 - C++ 11](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab8_C-11)
+- Lab 8 - Data Oriented Design
+### Cross Platform Development: ✓(W8)
 #### Labs
 - [Lab 2 - Dart Oop](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab2_Dart-Oop)
 - [Lab 3 - Dart Oop Extension](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab3_Dart-Oop-Extension)
@@ -52,7 +55,7 @@ Aspiring Secondary Maths Teacher
 - [Lab 6 - Flutter Navigation And Routing](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab4_Flutter-Navigation-Routing)
 - [Lab 7 - Flutter Styling](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab6_Flutter-Testing)
 - [Lab 8 - Flutter Testing](https://github.com/tristanwalmsley/flutter-testing)
-### Artificial Intelligence: ✓
+### Artificial Intelligence: ✓(W8)
 - [Lab 3 - Linear Regression](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab3_Linear-Regression)
 - [Lab 4 - Image Classification](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab4_Image-Classification)
 - [Lab 5 - Facial Emotion Recognition](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab5_Facial-Emotion-Recognition)
