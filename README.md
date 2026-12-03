@@ -28,7 +28,7 @@ Aspiring Secondary Maths Teacher
 ## Third Year Modules:
 ### Honours Degree Project:
 - [Artefact Deliverable](https://github.com/tristanwalmsley/CO3008_Honours-Degree-Project)
-### Games Development 2: ✓(W8)
+### Games Development 2: ✓(W9)
 #### Labs
 - [Lab 1 - Entity Intro](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab1_Entity-Intro)
 - [Lab 2 & 3 - Car Tag](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab2-3_Car-Tag)
@@ -44,8 +44,8 @@ Aspiring Secondary Maths Teacher
 - [Lab 4 - Optimisation](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab4_Optimisation)
 - [Lab 5 - Geometry Shaders (Geometry Shader & Silhouette)](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab5_Geometry-Shaders)
 - [Lab 6 - Particle System](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab6_Particle-System)
-- [Lab 7 - C++ 11](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab8_C-11)
-- [Lab 8 - Data Oriented Design](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab8_Data-Oriented-Design)
+- [Lab 8 - C++ 11](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab8_C-11)
+- [Lab 9 - Data Oriented Design](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab8_Data-Oriented-Design)
 ### Cross Platform Development: ✓(W8)
 #### Labs
 - [Lab 2 - Dart Oop](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab2_Dart-Oop)
@@ -55,7 +55,7 @@ Aspiring Secondary Maths Teacher
 - [Lab 6 - Flutter Navigation And Routing](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab4_Flutter-Navigation-Routing)
 - [Lab 7 - Flutter Styling](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab6_Flutter-Testing)
 - [Lab 8 - Flutter Testing](https://github.com/tristanwalmsley/flutter-testing)
-### Artificial Intelligence: ✓(W8)
+### Artificial Intelligence: ✓(W9)
 - [Lab 3 - Linear Regression](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab3_Linear-Regression)
 - [Lab 4 - Image Classification](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab4_Image-Classification)
 - [Lab 5 - Facial Emotion Recognition](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab5_Facial-Emotion-Recognition)
