@@ -36,7 +36,7 @@ Aspiring Secondary Maths Teacher
 - [Lab 5 - Lua Integration](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab5_Lua-Integration)
 - [Lab 6 - Component Entities](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab6_Component-Entities)
 - [Lab 7 - Concurrent Programming](https://github.com/tristanwalmsley/CO3301_Games-Development-2_Lab8_Data-Oriented-Design)
-### Maths and Technologies for Games: ✓(W8)
+### Maths and Technologies for Games: ✓(W9)
 #### Labs
 - [Lab 1 - Quaternion Class](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab1_Quaternion-Class)
 - [Lab 2 - Keyframe Animation](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab2_Keyframe-Animation)
