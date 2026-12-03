@@ -43,7 +43,7 @@ Aspiring Secondary Maths Teacher
 - [Lab 4 - Optimisation](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab4_Optimisation)
 - [Lab 5 - Geometry Shaders (Geometry Shader & Silhouette)](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab5_Geometry-Shaders)
 - [Lab 6 - Particle System](https://github.com/tristanwalmsley/CO3303_Maths-and-Technologies-For-Games_Lab6_Particle-System)
-### Cross Platform Development:
+### Cross Platform Development: ✓
 #### Labs
 - [Lab 2 - Dart Oop](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab2_Dart-Oop)
 - [Lab 3 - Dart Oop Extension](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab3_Dart-Oop-Extension)
@@ -52,7 +52,7 @@ Aspiring Secondary Maths Teacher
 - [Lab 6 - Flutter Navigation And Routing](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab4_Flutter-Navigation-Routing)
 - [Lab 7 - Flutter Styling](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab6_Flutter-Testing)
 - [Lab 8 - Flutter Testing](https://github.com/tristanwalmsley/flutter-testing)
-### Artificial Intelligence:
+### Artificial Intelligence: ✓
 - [Lab 3 - Linear Regression](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab3_Linear-Regression)
 - [Lab 4 - Image Classification](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab4_Image-Classification)
 - [Lab 5 - Facial Emotion Recognition](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab5_Facial-Emotion-Recognition)
