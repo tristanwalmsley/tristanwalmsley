@@ -50,8 +50,8 @@ Aspiring Secondary Maths Teacher
 - [Lab 4 - Flutter Widgets And Ui](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab4_Flutter-Widgets-And-Ui)
 - [Lab 5 - Flutter Widgets And Ui 2](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab5_Flutter-Widgets-And-Ui-2)
 - [Lab 6 - Flutter Navigation And Routing](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab4_Flutter-Navigation-Routing)
-- [Lab 7 - Flutter Styling]
-- [Lab 8 - Flutter Testing](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab6_Flutter-Testing)
+- [Lab 7 - Flutter Styling](https://github.com/tristanwalmsley/CO2404_Cross-Platform-Development_Lab6_Flutter-Testing)
+- [Lab 8 - Flutter Testing](https://github.com/tristanwalmsley/flutter-testing)
 ### Artificial Intelligence:
 - [Lab 3 - Linear Regression](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab3_Linear-Regression)
 - [Lab 4 - Image Classification](https://github.com/tristanwalmsley/CO3519_Artificial-Intelligence_Lab4_Image-Classification)
